@@ -20,8 +20,7 @@ SKIP_FILES = {
     "link_title.json",
     "link_url.json",
     "oversamples.json",
-    "restrictions.json",
-    "study_purpose.json"
+    "restrictions.json"
 }
 
 PROCESSING_ORDER = [
@@ -37,6 +36,7 @@ PROCESSING_ORDER = [
     "nationally_representative_sample",
     "geographic_coverage_areas",
     "smallest_geographic_unit",
+    "study_purpose.json",
     "study_design",
     "universe",
     "time_methods",
