@@ -36,7 +36,7 @@ PROCESSING_ORDER = [
     "nationally_representative_sample",
     "geographic_coverage_areas",
     "smallest_geographic_unit",
-    "study_purpose.json",
+    "study_purpose",
     "study_design",
     "universe",
     "time_methods",
