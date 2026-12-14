@@ -142,6 +142,8 @@
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#organization">Organization</a>
     </li>
+    <li class="toctree-l3"><a class="reference internal" href="#study-purpose">Study Purpose</a>
+    </li>
         </ul>
     </li>
     <li class="toctree-l2"><a class="reference internal" href="#icpsr-metadata-schema-version-history">ICPSR Metadata Schema Version History</a>
@@ -181,7 +183,7 @@
             <div class="section" itemprop="articleBody">
               
                 <h1 id="icpsr-metadata-schema">ICPSR Metadata Schema</h1>
-<p>Last updated: October 12, 2026</p>
+<p>Last updated: December 14, 2026</p>
 <p>This metadata schema is used to describe data collections at the Inter-university Consortium for Political and Social Research (ICPSR) after 2026. </p>
 <p>These rules and definitions document ICPSR's metadata practices and are intended to (a) assist ICPSR staff with metadata entry, and (b) help users – including data depositors and researchers – understand and interpret ICPSR metadata.</p>
 <p>Machine-actionable copies of metadata field definitions are also available in <a href="https://github.com/ICPSR/metadata/tree/main/rde_schema/property_bank">JSON Schema</a> format.</p>
@@ -483,6 +485,13 @@
 <td>No</td>
 <td>Multi-part element; see subfields</td>
 <td>An organization associated with an ICPSR data collection or service.</td>
+</tr>
+<tr>
+<td><a href="#study-purpose">Study Purpose</a></td>
+<td>No</td>
+<td>No</td>
+<td>Text</td>
+<td>The study's main goals and associated research questions.</td>
 </tr>
 </tbody>
 </table>
@@ -3431,6 +3440,19 @@ Email Address: info@urban.institute
 ROR Identifier: https://ror.org/0006s4z66
 </code></pre>
 <pre><code class="language-text">Organization Name: Internal Revenue Service
+</code></pre>
+<hr />
+<p><a id="study-purpose"></a></p>
+<h3 id="study-purpose">Study Purpose</h3>
+<p><strong>Description:</strong> The study's main goals and associated research questions.</p>
+<p><strong>Required:</strong> No</p>
+<p><strong>Repeatable:</strong> No</p>
+<p><strong>Accepted Values:</strong> Text</p>
+<p><strong>Usage Notes:</strong> The Study Purpose provides more specific information than the Summary element, such as the data collection's objectives, intended achievements, and research questions the principal investigators sought to answer. This element can also include historical or background information about the research project. As with the Summary, the text should be written in third person and avoid any commentary on the data collection's outcomes.</p>
+<p><strong>Examples:</strong></p>
+<pre><code class="language-text">The purpose of this study is to advance understanding of the barriers and enablers associated with colorectal cancer (CRC) screening among Somali men ages 50-74 in Minnesota.
+</code></pre>
+<pre><code class="language-text">The purpose of the study's qualitative phase is to explore veterans' experiences by identifying factors that they believe caused or contributed to their contact with the criminal justice system.
 </code></pre>
 <hr />
 <h2 id="icpsr-metadata-schema-version-history">ICPSR Metadata Schema Version History</h2>
