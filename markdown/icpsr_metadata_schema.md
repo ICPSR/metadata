@@ -1,6 +1,6 @@
 # ICPSR Metadata Schema
 
-Last updated: October 12, 2026
+Last updated: December 14, 2026
 
 
 This metadata schema is used to describe data collections at the Inter-university Consortium for Political and Social Research (ICPSR) after 2026. 
@@ -53,6 +53,7 @@ Machine-actionable copies of metadata field definitions are also available in [J
 | [Citation](#citation) | No | No | Text | The official way to reference the data collection in writing. |
 | [Person](#person) | No | No | Multi-part element; see subfields | A person associated with an ICPSR data collection or service. |
 | [Organization](#organization) | No | No | Multi-part element; see subfields | An organization associated with an ICPSR data collection or service. |
+| [Study Purpose](#study-purpose) | No | No | Text | The study's main goals and associated research questions. |
 
 ---
 
@@ -3632,6 +3633,32 @@ ROR Identifier: https://ror.org/0006s4z66
 
 ```text
 Organization Name: Internal Revenue Service
+```
+
+
+---
+
+<a id="study-purpose"></a>
+### Study Purpose
+
+**Description:** The study's main goals and associated research questions.
+
+**Required:** No
+
+**Repeatable:** No
+
+**Accepted Values:** Text
+
+**Usage Notes:** The Study Purpose provides more specific information than the Summary element, such as the data collection's objectives, intended achievements, and research questions the principal investigators sought to answer. This element can also include historical or background information about the research project. As with the Summary, the text should be written in third person and avoid any commentary on the data collection's outcomes.
+
+**Examples:**
+
+```text
+The purpose of this study is to advance understanding of the barriers and enablers associated with colorectal cancer (CRC) screening among Somali men ages 50-74 in Minnesota.
+```
+
+```text
+The purpose of the study's qualitative phase is to explore veterans' experiences by identifying factors that they believe caused or contributed to their contact with the criminal justice system.
 ```
 
 
