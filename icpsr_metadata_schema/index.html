@@ -183,7 +183,7 @@
             <div class="section" itemprop="articleBody">
               
                 <h1 id="icpsr-metadata-schema">ICPSR Metadata Schema</h1>
-<p>Last updated: December 14, 2026</p>
+<p>Last updated: December 15, 2026</p>
 <p>This metadata schema is used to describe data collections at the Inter-university Consortium for Political and Social Research (ICPSR) after 2026. </p>
 <p>These rules and definitions document ICPSR's metadata practices and are intended to (a) assist ICPSR staff with metadata entry, and (b) help users – including data depositors and researchers – understand and interpret ICPSR metadata.</p>
 <p>Machine-actionable copies of metadata field definitions are also available in <a href="https://github.com/ICPSR/metadata/tree/main/rde_schema/property_bank">JSON Schema</a> format.</p>
@@ -1172,6 +1172,7 @@
 <p><strong>Required:</strong> Yes</p>
 <p><strong>Repeatable:</strong> Yes</p>
 <p><strong>Accepted Values:</strong> Multi-part element; see subfields</p>
+<p><strong>Usage Notes:</strong> Time periods are required for data collections to which a time period applies, which is most ICPSR data collections. If no time period can be meaningfully assigned, as with synthetic data, simulations, or code, omit this element.</p>
 <h4 id="subfields_6">Subfields:</h4>
 <table>
 <thead>
@@ -1273,7 +1274,8 @@
 <p><strong>Required:</strong> Yes</p>
 <p><strong>Repeatable:</strong> Yes</p>
 <p><strong>Accepted Values:</strong> Multi-part element; see subfields</p>
-<p><strong>Usage Notes:</strong> When choosing Geographic Coverage Areas: </p>
+<p><strong>Usage Notes:</strong> Geographic coverage areas are required for all data collections that can be situated in a place, which is most ICPSR data collections. If no geographic coverage area can meaningfully be assigned, as with synthetic data, simulations, or code, omit this element.</p>
+<p>When choosing Geographic Coverage Areas: </p>
 <ul>
 <li>Select the country, state, city, county, region, or continent covered by the study.  </li>
 <li>Spell out place names completely instead of using acronyms. For example, enter "United States" instead of "USA."  </li>
