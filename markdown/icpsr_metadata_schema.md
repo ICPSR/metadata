@@ -24,6 +24,7 @@ Machine-actionable copies of metadata field definitions are also available in [J
 | [Nationally Representative Sample](#nationally-representative-sample) | No | No | Text | Indicates whether the data collection uses a sampling design intended to represent the demographics, behaviors, and/or characteristics of the entire nation. This typically involves probability-based methods that allow generalization. It does not include convenience samples that appear similar to the nation by chance. |
 | [Geographic Coverage Areas](#geographic-coverage-areas) | Yes | Yes | Multi-part element; see subfields | The geographic locations where the data refer or are related. |
 | [Smallest Geographic Unit](#smallest-geographic-unit) | No | No | Multi-part element; see subfields | The smallest geographic unit (e.g., state or census tract) that can be readily identified from a variable in the data. |
+| [Study Purpose](#study-purpose) | No | No | Text | The study's main goals and associated research questions. |
 | [Study Design](#study-design) | No | No | Text | The procedures used to contact participants and gather data. |
 | [Universe](#universe) | No | No | Text | The total group of persons or other entities (e.g., households or organizations) that were the object of research and to which analytic results refer. |
 | [Time Methods](#time-methods) | No | Yes | Multi-part element; see subfields | The methods used to collect data over time, like snapshots at one point (cross-sectional) or repeatedly (longitudinal) to study changes or trends. |
@@ -53,7 +54,6 @@ Machine-actionable copies of metadata field definitions are also available in [J
 | [Citation](#citation) | No | No | Text | The official way to reference the data collection in writing. |
 | [Person](#person) | No | No | Multi-part element; see subfields | A person associated with an ICPSR data collection or service. |
 | [Organization](#organization) | No | No | Multi-part element; see subfields | An organization associated with an ICPSR data collection or service. |
-| [Study Purpose](#study-purpose) | No | No | Text | The study's main goals and associated research questions. |
 
 ---
 
@@ -1429,6 +1429,32 @@ URI: /api/v1/vocab-terms/smallestGeographicUnits/terms/PostalCodeZipCode
 Label: State/Province
 Code: StateProvince
 URI: /api/v1/vocab-terms/smallestGeographicUnits/terms/StateProvince
+```
+
+
+---
+
+<a id="study-purpose"></a>
+### Study Purpose
+
+**Description:** The study's main goals and associated research questions.
+
+**Required:** No
+
+**Repeatable:** No
+
+**Accepted Values:** Text
+
+**Usage Notes:** The Study Purpose provides more specific information than the Summary element, such as the data collection's objectives, intended achievements, and research questions the principal investigators sought to answer. This element can also include historical or background information about the research project. As with the Summary, the text should be written in third person and avoid any commentary on the data collection's outcomes.
+
+**Examples:**
+
+```text
+The purpose of this study is to advance understanding of the barriers and enablers associated with colorectal cancer (CRC) screening among Somali men ages 50-74 in Minnesota.
+```
+
+```text
+The purpose of the study's qualitative phase is to explore veterans' experiences by identifying factors that they believe caused or contributed to their contact with the criminal justice system.
 ```
 
 
@@ -3633,32 +3659,6 @@ ROR Identifier: https://ror.org/0006s4z66
 
 ```text
 Organization Name: Internal Revenue Service
-```
-
-
----
-
-<a id="study-purpose"></a>
-### Study Purpose
-
-**Description:** The study's main goals and associated research questions.
-
-**Required:** No
-
-**Repeatable:** No
-
-**Accepted Values:** Text
-
-**Usage Notes:** The Study Purpose provides more specific information than the Summary element, such as the data collection's objectives, intended achievements, and research questions the principal investigators sought to answer. This element can also include historical or background information about the research project. As with the Summary, the text should be written in third person and avoid any commentary on the data collection's outcomes.
-
-**Examples:**
-
-```text
-The purpose of this study is to advance understanding of the barriers and enablers associated with colorectal cancer (CRC) screening among Somali men ages 50-74 in Minnesota.
-```
-
-```text
-The purpose of the study's qualitative phase is to explore veterans' experiences by identifying factors that they believe caused or contributed to their contact with the criminal justice system.
 ```
 
 
