@@ -3,6 +3,7 @@
   "$id": "https://archive.icpsr.umich.edu/schema/property_banks/time_periods",
   "title": "Time Periods",
   "description": "The time period(s) to which the data refer, regardless of when the data were collected.",
+  "usageNotes": "Time periods are required for data collections to which a time period applies, which is most ICPSR data collections. If no time period can be meaningfully assigned, as with synthetic data, simulations, or code, omit this element.",
   "type": "array",
   "items": {
     "type": "object",
