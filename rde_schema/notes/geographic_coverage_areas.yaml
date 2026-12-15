@@ -2,6 +2,8 @@
   $schema: https://json-schema.org/draft-07/schema#
   $id: https://schemas.icpsr.umich.edu/notes/geographic_coverage_areas
   usageNotes: |
+    Geographic coverage areas are required for all data collections that can be situated in a place, which is most ICPSR data collections. If no geographic coverage area can meaningfully be assigned, as with synthetic data, simulations, or code, omit this element.
+    
     When choosing Geographic Coverage Areas: 
     
     * Select the country, state, city, county, region, or continent covered by the study.  
