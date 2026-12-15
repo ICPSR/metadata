@@ -84,6 +84,8 @@
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#smallest-geographic-unit">Smallest Geographic Unit</a>
     </li>
+    <li class="toctree-l3"><a class="reference internal" href="#study-purpose">Study Purpose</a>
+    </li>
     <li class="toctree-l3"><a class="reference internal" href="#study-design">Study Design</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#universe">Universe</a>
@@ -141,8 +143,6 @@
     <li class="toctree-l3"><a class="reference internal" href="#person">Person</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#organization">Organization</a>
-    </li>
-    <li class="toctree-l3"><a class="reference internal" href="#study-purpose">Study Purpose</a>
     </li>
         </ul>
     </li>
@@ -282,6 +282,13 @@
 <td>No</td>
 <td>Multi-part element; see subfields</td>
 <td>The smallest geographic unit (e.g., state or census tract) that can be readily identified from a variable in the data.</td>
+</tr>
+<tr>
+<td><a href="#study-purpose">Study Purpose</a></td>
+<td>No</td>
+<td>No</td>
+<td>Text</td>
+<td>The study's main goals and associated research questions.</td>
 </tr>
 <tr>
 <td><a href="#study-design">Study Design</a></td>
@@ -485,13 +492,6 @@
 <td>No</td>
 <td>Multi-part element; see subfields</td>
 <td>An organization associated with an ICPSR data collection or service.</td>
-</tr>
-<tr>
-<td><a href="#study-purpose">Study Purpose</a></td>
-<td>No</td>
-<td>No</td>
-<td>Text</td>
-<td>The study's main goals and associated research questions.</td>
 </tr>
 </tbody>
 </table>
@@ -1734,6 +1734,19 @@ URI: /api/v1/vocab-terms/smallestGeographicUnits/terms/PostalCodeZipCode
 <pre><code class="language-text">Label: State/Province
 Code: StateProvince
 URI: /api/v1/vocab-terms/smallestGeographicUnits/terms/StateProvince
+</code></pre>
+<hr />
+<p><a id="study-purpose"></a></p>
+<h3 id="study-purpose">Study Purpose</h3>
+<p><strong>Description:</strong> The study's main goals and associated research questions.</p>
+<p><strong>Required:</strong> No</p>
+<p><strong>Repeatable:</strong> No</p>
+<p><strong>Accepted Values:</strong> Text</p>
+<p><strong>Usage Notes:</strong> The Study Purpose provides more specific information than the Summary element, such as the data collection's objectives, intended achievements, and research questions the principal investigators sought to answer. This element can also include historical or background information about the research project. As with the Summary, the text should be written in third person and avoid any commentary on the data collection's outcomes.</p>
+<p><strong>Examples:</strong></p>
+<pre><code class="language-text">The purpose of this study is to advance understanding of the barriers and enablers associated with colorectal cancer (CRC) screening among Somali men ages 50-74 in Minnesota.
+</code></pre>
+<pre><code class="language-text">The purpose of the study's qualitative phase is to explore veterans' experiences by identifying factors that they believe caused or contributed to their contact with the criminal justice system.
 </code></pre>
 <hr />
 <p><a id="study-design"></a></p>
@@ -3440,19 +3453,6 @@ Email Address: info@urban.institute
 ROR Identifier: https://ror.org/0006s4z66
 </code></pre>
 <pre><code class="language-text">Organization Name: Internal Revenue Service
-</code></pre>
-<hr />
-<p><a id="study-purpose"></a></p>
-<h3 id="study-purpose">Study Purpose</h3>
-<p><strong>Description:</strong> The study's main goals and associated research questions.</p>
-<p><strong>Required:</strong> No</p>
-<p><strong>Repeatable:</strong> No</p>
-<p><strong>Accepted Values:</strong> Text</p>
-<p><strong>Usage Notes:</strong> The Study Purpose provides more specific information than the Summary element, such as the data collection's objectives, intended achievements, and research questions the principal investigators sought to answer. This element can also include historical or background information about the research project. As with the Summary, the text should be written in third person and avoid any commentary on the data collection's outcomes.</p>
-<p><strong>Examples:</strong></p>
-<pre><code class="language-text">The purpose of this study is to advance understanding of the barriers and enablers associated with colorectal cancer (CRC) screening among Somali men ages 50-74 in Minnesota.
-</code></pre>
-<pre><code class="language-text">The purpose of the study's qualitative phase is to explore veterans' experiences by identifying factors that they believe caused or contributed to their contact with the criminal justice system.
 </code></pre>
 <hr />
 <h2 id="icpsr-metadata-schema-version-history">ICPSR Metadata Schema Version History</h2>
