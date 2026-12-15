@@ -979,7 +979,9 @@ No
 
 **Accepted Values:** Multi-part element; see subfields
 
-**Usage Notes:** When choosing Geographic Coverage Areas: 
+**Usage Notes:** Geographic coverage areas are required for all data collections that can be situated in a place, which is most ICPSR data collections. If no geographic coverage area can meaningfully be assigned, as with synthetic data, simulations, or code, omit this element.
+
+When choosing Geographic Coverage Areas: 
 
 * Select the country, state, city, county, region, or continent covered by the study.  
 * Spell out place names completely instead of using acronyms. For example, enter "United States" instead of "USA."  
